@@ -311,6 +311,10 @@
     "July 14, 2026": {
       "date": "July 14, 2026",
       "url": "https://www.youtube.com/watch?v=3X8q6nmVGCs"
+    },
+    "November 17, 2026": {
+      "date": "November 17, 2026",
+      "url": "https://www.youtube.com/watch?v=vdRuFHJ8SoI"
     }
   },
   "_2023_meetings": [
@@ -2661,5 +2665,40 @@
     "label": "Agenda Package",
     "date": "Unknown date",
     "downloaded_at": "2026-11-16T22:41:27.452805"
+  },
+  "https://nipissingtownship.com/wp-content/uploads/2026/11/Minutes-November-17-2026.pdf": {
+    "filename": "Minutes-November-17-2026.pdf",
+    "year": "2026",
+    "label": "Minutes",
+    "date": "Unknown date",
+    "downloaded_at": "2026-12-01T03:27:09.180841"
+  },
+  "https://nipissingtownship.com/wp-content/uploads/2026/11/November-26-Special-Meeting-Education.pdf": {
+    "filename": "November-26-Special-Meeting-Education.pdf",
+    "year": "2026",
+    "label": "Agenda",
+    "date": "Unknown date",
+    "downloaded_at": "2026-12-01T03:27:09.517612"
+  },
+  "https://nipissingtownship.com/wp-content/uploads/2026/11/Minutes-November-26-2026-Special-Meeting.pdf": {
+    "filename": "Minutes-November-26-2026-Special-Meeting.pdf",
+    "year": "2026",
+    "label": "Minutes",
+    "date": "Unknown date",
+    "downloaded_at": "2026-12-01T03:27:09.792987"
+  },
+  "https://nipissingtownship.com/wp-content/uploads/2026/11/Agenda-December-1-2026.pdf": {
+    "filename": "Agenda-December-1-2026.pdf",
+    "year": "2026",
+    "label": "Agenda",
+    "date": "Unknown date",
+    "downloaded_at": "2026-12-01T03:27:10.107031"
+  },
+  "https://nipissingtownship.com/wp-content/uploads/2026/11/Agenda-Package-December-1-2026.pdf": {
+    "filename": "Agenda-Package-December-1-2026.pdf",
+    "year": "2026",
+    "label": "Agenda Package",
+    "date": "Unknown date",
+    "downloaded_at": "2026-12-01T03:27:10.789888"
   }
 }
