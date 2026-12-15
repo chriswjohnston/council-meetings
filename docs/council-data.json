@@ -3,6 +3,19 @@
     {
       "date": "Unknown date",
       "display_date": "Unknown date",
+      "year": 2027,
+      "meeting_type": "Regular",
+      "title": "",
+      "agenda_url": null,
+      "minutes_url": null,
+      "package_url": null,
+      "video_url": null,
+      "summary": null,
+      "cancelled": false
+    },
+    {
+      "date": "Unknown date",
+      "display_date": "Unknown date",
       "year": 2026,
       "meeting_type": "Regular",
       "title": "",
