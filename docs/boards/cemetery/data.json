@@ -10,6 +10,22 @@
   },
   "meetings": [
     {
+      "date": "2027-01-06",
+      "display_date": "January 6, 2027",
+      "year": 2027,
+      "is_future": true,
+      "cancelled": false,
+      "rescheduled": false,
+      "postponed": false,
+      "agenda_url": "https://nipissingtownship.com/wp-content/uploads/2026/12/CEMETERY-Committee-AGENDA-January-2027.pdf",
+      "minutes_url": null,
+      "package_url": null,
+      "board_id": "cemetery",
+      "board_name": "Cemetery Committee",
+      "summary": null,
+      "events": []
+    },
+    {
       "date": "2026-05-20",
       "display_date": "May 20, 2026",
       "year": 2026,
@@ -26,5 +42,5 @@
       "events": []
     }
   ],
-  "generated": "2026-12-24T13:14:57.154740"
+  "generated": "2026-12-25T13:03:44.226928"
 }
